@@ -65,11 +65,12 @@ Continue for unmet acceptance criteria when a useful check is feasible. If block
 
 `Question -> evidence map -> key unknown -> discriminating check -> revised conclusion -> acceptance`.
 
-Read the [field guide](references/field-guide.md) when selecting tools, designing checks or reporting results. Stay within the task's authorization. Keep samples and environment-specific details in local case records.
+Read the relevant sections of the [field guide](references/field-guide.md) when selecting tools, designing checks or reporting results. Stay within the task's authorization. Keep samples and environment-specific details in local case records.
 
-For rendering follow-ups, read the applicable guidance:
+For focused follow-ups, read the applicable guidance:
 
+- Animated assets, interactive illustrations or action systems: [animation and interaction reconstruction](references/field-guide.md#animation-and-interaction-reconstruction).
 - Visible defects or incomplete anti-aliasing: [diagnose the final image](references/field-guide.md#diagnose-the-final-image).
 - Quality upgrades or additional characters and outfits: [verify assets and variant contracts](references/field-guide.md#verify-assets-and-variant-contracts).
-- Requested interactive pipeline debugging: [inspect executed work](references/field-guide.md#inspect-executed-work).
+- Requested pipeline, pose or behavior debugging: [inspect executed work](references/field-guide.md#inspect-executed-work).
 - HTML/viewer resolution, presentation and delivery: [deliver an inspectable viewer](references/field-guide.md#deliver-an-inspectable-viewer).

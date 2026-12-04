@@ -42,6 +42,8 @@ Record evidence layer separately from claim status:
 
 Parameter origin is separate: **recovered** values come from cited target evidence; **fitted** values are chosen to meet an objective. Record transformations to effective values. Fitting does not resolve an unknown target value.
 
+Trace source data through decoding and conversion to its consumer. Retiming, pose matching, bone remapping, quantization or channel conversion must retain their own provenance; the transformed result does not automatically inherit the source's fidelity claim.
+
 ## Check pipeline coverage
 
 For each stage relevant to the requested reconstruction, record:
@@ -66,6 +68,30 @@ Follow the chain to the final displayed or consumed output. Missing core stages 
 With static evidence only, leave unsupported runtime questions open. A local pass does not establish system equivalence. Choose checks that can resolve a claim or acceptance condition.
 
 Retain comparison inputs, candidate versions, masks and measurement methods. If these change, repeat matched comparisons before attributing improvement. Keep numerical error separate from pipeline correctness.
+
+## Animation and interaction reconstruction
+
+Use the relevant subsections when the requested reconstruction depends on animated assets or behavior over time.
+
+### Bind and evaluate the selected animation
+
+Identify the actual representation and format/runtime version before choosing a playback path. Trace frame references, texture pages, geometry and pivots for sprite animation; tracks, skeletons, rest/bind transforms, constraints and attachments for skeletal animation. Check the references actually consumed, including bones first used by a new variant. Shared names do not establish identity or compatibility.
+
+Interpret empty tracks and default values using the source format. Record the dependency order and clocks for sampling, blending, constraints, attachment evaluation and timed events. Determine which system owns each component of world displacement: animation, controller or physics. Check loops, direction changes and transition poses where applicable, using source-supported expectations rather than universal angle, distance or foot-height thresholds.
+
+### Recover behavior transitions
+
+Separate input acceptance, buffering, consumption and transition execution. For relevant states, record permitted actions, guards, priorities, timed windows, resource conditions and entry/exit effects, including how pending input is retained or cleared. Trace the selected animation, pose parameters, attachments and events back to those decisions.
+
+Check normal and interrupted sequences: holding and releasing an interaction, changing a stage or tool, cancelling an action, or exhausting a resource. Confirm what remains active after a transition and preserve variant exceptions. Similar poses and motion-speed peaks can help diagnose or fit timing; they do not independently prove target transition or hit-event semantics.
+
+### Validate a behavior before scaling it
+
+Choose a representative end-to-end behavior that exercises the important data and control paths. Keep the initial state, input sequence, timing and expected observations reproducible. Sample entries, sustained states, boundary transitions, releases, interruptions, endings and loops as relevant. Use fixed stepping to isolate timing and different timesteps to check timestep dependence. Stabilize assets and viewport dimensions before image capture.
+
+Combine state/event traces and numerical checks with visual inspection. Record which objects, behaviors and intervals were exercised; distinguish inventory, decode/load checks and behavioral coverage. After fixing a shared-contract defect, check the affected family before applying the correction more broadly.
+
+Expand through matching contracts, keeping new branches and unresolved variants explicit. Recheck resource lifetime and switching behavior as the collection grows. Early inventory and diversity probes remain useful; expansion does not require exhaustive testing of every possible combination or an unrelated precision target.
 
 ## Diagnose the final image
 
@@ -92,11 +118,13 @@ For character or outfit collections, keep a compact per-variant record of identi
 
 ## Inspect executed work
 
-Apply this when the requested deliverable includes an interactive renderer inspector. Generate the stage list and metadata from actual execution: order, inputs and outputs, resource identities, dimensions/formats and relevant draw, depth, blend or sampling state. Distinguish current outputs, retained history and cached or substituted inputs. A reconstruction trace establishes its own execution, not the target game's schedule.
+Apply this when the deliverable calls for an execution inspector. For rendering, generate the stage list and metadata from actual execution: order, inputs and outputs, resource identities, dimensions/formats and relevant draw, depth, blend or sampling state. Distinguish current outputs, retained history and cached or substituted inputs. A reconstruction trace establishes its own execution, not the target game's schedule.
+
+For animation and interaction, expose the actual selected resource, state, time, blend/constraint values and relevant transition conditions. Separate behavior topology from pose/data flow when useful. Label inferred or manually reconstructed structure and debug operations that force a state or override a pose instead of exercising normal conditions.
 
 Capture stage outputs before reused buffers overwrite them. Label whether a stage control displays a recorded result or actually stops execution. Make depth/channel visualization and display conversions explicit; presentation views are not raw buffer values.
 
-Preserve rendering behavior while observing it: restore graphics state changed by inspection and avoid advancing or resetting temporal history merely to view a buffer. Disclose unavoidable redraws or resets and re-establish matched state before comparing the final result with inspection enabled and disabled: hold render/output dimensions fixed and let temporal history converge. Test layout-driven resizing separately. Record any instrumentation cost separately from rendering performance.
+Preserve evaluated behavior while observing it: restore graphics state changed by inspection and avoid advancing or resetting animation clocks or temporal history merely to inspect a result. Disclose unavoidable redraws or resets and re-establish matched state before comparing the final result with inspection enabled and disabled: hold render/output dimensions fixed and let temporal history converge. Test layout-driven resizing separately. Record instrumentation cost separately from normal execution performance.
 
 ## Deliver an inspectable viewer
 
@@ -105,6 +133,8 @@ Use the relevant parts for HTML/viewer deliverables; an inspector, dark backgrou
 - **Resolution:** distinguish internal render targets, output/drawing-buffer dimensions and CSS display size, including device pixel ratio. Define whether presets control height, total dimensions or render scale. Report requested and actual dimensions and capability limits. Preserve the selected quality semantics when panels change layout, resize dependent targets and invalidate affected temporal history when dimensions change.
 - **Presentation:** keep backdrop, ground, grid and display shadows configurable and label their provenance. Separate viewer additions from recovered target materials, lighting and scene behavior; a display floor or fitted shadow does not establish original-scene equivalence.
 - **Portable delivery:** build from declared runtime dependencies, including optional variants and their material paths. Check reference closure, archive contents and integrity, then launch the delivered entry point using only package contents in an isolated location or server. Detect reliance on development paths, browser caches or undeclared network resources. Exercise the default and representative additional paths. Report package-integrity and runtime-startup results separately; neither substitutes for the other.
+
+Verify every promised launch mode; direct-file and HTTP support are separate commitments. Bind validation to an artifact manifest or relevant hashes, the environment and exercised cases. Changes invalidate the checks whose assumptions they affect; rerun those checks and retain the scope of results not repeated.
 
 ## Choose the delivery checkpoint
 
@@ -136,3 +166,11 @@ Environment: task-created tools or processes, changes and cleanup status
 On resumption, verify that target identity, artifacts and conditions match the record before reusing evidence. Runner interruptions are not target limitations.
 
 Deliver the result, supported scope, residuals and minimal reproduction steps. Test the delivered entry point and package, not only a development preview. Restore temporary changes to the target; remove only task-created temporary tools or processes. Retain evidence and user data. Keep sample-specific details in local case records.
+
+## Case references
+
+Read an example only when its failure pattern or decision is relevant. These sanitized accounts illustrate the methods; they are not additional rules, downloadable game assets or independently reproducible benchmarks.
+
+- [Unity / Spine interaction](cases/unity-2d-interaction.md): frame/page bindings, interaction stages and variant expansion.
+- [Unreal character actions](cases/unreal-character-actions.md): animation mappings, attachment changes and pose inspection.
+- [Custom-engine combat](cases/custom-engine-combat.md): input buffering, transition timing, root motion and shared-rig variants.
