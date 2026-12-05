@@ -15,6 +15,9 @@
 |---|---|---|
 | Azur Promilia | 实时渲染管线检查 | [打开 HTML](https://promilia-character-study.pages.dev/?character=skin-1010101) |
 | Remielle / ZZZ | 动画、次级运动、多 pass 渲染 | [打开 HTML](https://remielle-motion-study.pages.dev/) |
+| Brown Dust II | Unity SpriteAtlas 场景、Spine 互动与骨骼/网格绑定检查 | [打开 HTML](https://browndust2-animation-study.pages.dev/) |
+| MHO | Unreal 角色动作、武器附件、状态与渲染管线 | [打开 HTML](https://mho-action-study.pages.dev/) |
+| Where Winds Meet | 自研引擎：10 种武器动作、服装、轻功与状态检查 | [打开 HTML](https://wwm-combat-study.pages.dev/) |
 
 <details open>
 <summary><strong>Azur Promilia — 实时管线检查</strong></summary>

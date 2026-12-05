@@ -15,6 +15,9 @@
 |---|---|---|
 | Azur Promilia | リアルタイムのレンダーパイプライン検査 | [HTMLを開く](https://promilia-character-study.pages.dev/?character=skin-1010101) |
 | Remielle / ZZZ | アニメーション、二次モーション、多段パスレンダリング | [HTMLを開く](https://remielle-motion-study.pages.dev/) |
+| Brown Dust II | Unity SpriteAtlas シーン、Spine インタラクション、スケルトン／バインドの可視化 | [HTMLを開く](https://browndust2-animation-study.pages.dev/) |
+| MHO | Unreal キャラクター動作、武器アタッチメント、状態とレンダーパイプライン | [HTMLを開く](https://mho-action-study.pages.dev/) |
+| Where Winds Meet | 独自エンジン：10種の武器動作、衣装、軽功と状態ワークベンチ | [HTMLを開く](https://wwm-combat-study.pages.dev/) |
 
 <details open>
 <summary><strong>Azur Promilia — リアルタイムのパイプライン検査</strong></summary>

@@ -15,6 +15,9 @@ This release provides an agent skill and worked examples. Universal one-click au
 |---|---|---|
 | Azur Promilia | Live render-pipeline inspection | [Open HTML](https://promilia-character-study.pages.dev/?character=skin-1010101) |
 | Remielle / ZZZ | Animation, secondary motion, multi-pass rendering | [Open HTML](https://remielle-motion-study.pages.dev/) |
+| Brown Dust II | Unity SpriteAtlas scene, Spine interaction and rig inspection | [Open HTML](https://browndust2-animation-study.pages.dev/) |
+| MHO | Unreal character actions, weapon attachments, states and render pipeline | [Open HTML](https://mho-action-study.pages.dev/) |
+| Where Winds Meet | Custom engine: 10-weapon actions, outfits, qinggong and state inspection | [Open HTML](https://wwm-combat-study.pages.dev/) |
 
 <details open>
 <summary><strong>Azur Promilia — live pipeline inspection</strong></summary>
