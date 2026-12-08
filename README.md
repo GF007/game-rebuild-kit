@@ -15,9 +15,12 @@ This release provides an agent skill and worked examples. Universal one-click au
 |---|---|---|
 | Azur Promilia | Live render-pipeline inspection | [Open HTML](https://promilia-character-study.pages.dev/?character=skin-1010101) |
 | Remielle / ZZZ | Animation, secondary motion, multi-pass rendering | [Open HTML](https://remielle-motion-study.pages.dev/) |
-| Brown Dust II | Unity SpriteAtlas scene, Spine interaction and rig inspection | [Open HTML](https://browndust2-animation-study.pages.dev/) |
-| MHO | Unreal character actions, weapon attachments, states and render pipeline | [Open HTML](https://mho-action-study.pages.dev/) |
-| Where Winds Meet | Custom engine: 10-weapon actions, outfits, qinggong and state inspection | [Open HTML](https://wwm-combat-study.pages.dev/) |
+| Case A · 棕尘 xx | Unity SpriteAtlas scene, Spine interaction and rig inspection | [Open HTML](https://game-rebuild-study-a.pages.dev/) |
+| Case B · MH xx | Unreal character actions, weapon attachments, states and render pipeline | [Open HTML](https://game-rebuild-study-b.pages.dev/) |
+| Case C · 燕云 xx | Custom engine: 10-weapon actions, outfits, qinggong and state inspection | [Open HTML](https://game-rebuild-study-c.pages.dev/) |
+| Case D · jiao力xx | Voxel destruction and construction, material/mesh inspection, procedural character states | [Open HTML](https://game-rebuild-study-d.pages.dev/) |
+
+Cases A–D use abbreviated labels for independent, unofficial learning and technical research. Third-party content remains the property of its respective rights holders; no commercial-use permission or complete native-game equivalence is implied.
 
 <details open>
 <summary><strong>Azur Promilia — live pipeline inspection</strong></summary>

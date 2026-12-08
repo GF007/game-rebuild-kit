@@ -15,9 +15,12 @@
 |---|---|---|
 | Azur Promilia | リアルタイムのレンダーパイプライン検査 | [HTMLを開く](https://promilia-character-study.pages.dev/?character=skin-1010101) |
 | Remielle / ZZZ | アニメーション、二次モーション、多段パスレンダリング | [HTMLを開く](https://remielle-motion-study.pages.dev/) |
-| Brown Dust II | Unity SpriteAtlas シーン、Spine インタラクション、スケルトン／バインドの可視化 | [HTMLを開く](https://browndust2-animation-study.pages.dev/) |
-| MHO | Unreal キャラクター動作、武器アタッチメント、状態とレンダーパイプライン | [HTMLを開く](https://mho-action-study.pages.dev/) |
-| Where Winds Meet | 独自エンジン：10種の武器動作、衣装、軽功と状態ワークベンチ | [HTMLを開く](https://wwm-combat-study.pages.dev/) |
+| Case A · 棕尘 xx | Unity SpriteAtlas シーン、Spine インタラクション、スケルトン／バインドの可視化 | [HTMLを開く](https://game-rebuild-study-a.pages.dev/) |
+| Case B · MH xx | Unreal キャラクター動作、武器アタッチメント、状態とレンダーパイプライン | [HTMLを開く](https://game-rebuild-study-b.pages.dev/) |
+| Case C · 燕云 xx | 独自エンジン：10種の武器動作、衣装、軽功と状態ワークベンチ | [HTMLを開く](https://game-rebuild-study-c.pages.dev/) |
+| Case D · jiao力xx | ボクセル破壊・地形生成、材質／メッシュ検査、プロシージャルなキャラクター状態 | [HTMLを開く](https://game-rebuild-study-d.pages.dev/) |
+
+Case A–D は略称を用いた独立・非公式の学習／技術研究デモです。第三者コンテンツの権利は各権利者に帰属し、商用利用の許諾や元のゲームとの完全な同等性を示すものではありません。
 
 <details open>
 <summary><strong>Azur Promilia — リアルタイムのパイプライン検査</strong></summary>
