@@ -94,19 +94,20 @@ The skill and field guide are maintained in English.
 |---|---|
 | Focus | Game logic, animation, physics, rendering and reconstruction audits |
 | Requirements | No runtime dependencies for the skill itself; analysis tools depend on the target and question |
-| Included | One skill, one field guide, three sanitized case notes and representative media |
+| Included | One skill, one field guide, four sanitized case notes and representative media |
 | Not included | Extracted game assets, format decoders, a viewer runtime or an automated reconstruction system |
-| Current evidence | Unity/Spine, Unreal and custom-engine case work, including iterative and transferred work; general effectiveness needs further evaluation |
+| Current evidence | Unity/Spine, Unreal, custom-engine and Source 2 case work, including iterative and transferred work; general effectiveness needs further evaluation |
 
 Keep samples and task-specific scripts in local case directories. Select existing tools as needed; add shared code only when repeated use justifies it.
 
 ## Method case notes
 
-These optional, sanitized references explain decisions and validation limits. Private evidence and game assets are not distributed; the cases are not three independent cold-start benchmarks.
+These optional, sanitized references explain decisions and validation limits. Private evidence and game assets are not distributed; the cases are not independent cold-start benchmarks.
 
 - [Unity / Spine interaction](skills/game-analysis/references/cases/unity-2d-interaction.md): frame/page bindings and staged interaction.
 - [Unreal character actions](skills/game-analysis/references/cases/unreal-character-actions.md): animation mappings and changing attachments.
 - [Custom-engine combat](skills/game-analysis/references/cases/custom-engine-combat.md): input buffering, root motion and shared-rig variants.
+- [Source 2 shooter animation graph](skills/game-analysis/references/cases/source2-shooter-animgraph.md): layered state graphs, secondary cloth physics, cross-layer omission audits and large-roster variants.
 
 ## Method
 

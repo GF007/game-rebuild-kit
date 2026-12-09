@@ -94,19 +94,20 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 |---|---|
 | 重点 | 游戏逻辑、动画、物理、渲染，以及重建结果的核验 |
 | 运行要求 | 技能本身没有运行时依赖；分析工具根据目标与问题选择 |
-| 包含内容 | 一个 Skill、一份 field-guide、三份脱敏案例记录和代表性展示素材 |
+| 包含内容 | 一个 Skill、一份 field-guide、四份脱敏案例记录和代表性展示素材 |
 | 不包含 | 提取出的游戏资产、格式解码器、查看器运行程序或自动重建系统 |
-| 当前依据 | Unity/Spine、Unreal 与自研引擎案例，包含迭代与迁移工作；普遍有效性仍需进一步验证 |
+| 当前依据 | Unity/Spine、Unreal、自研引擎与 Source 2 案例，包含迭代与迁移工作；普遍有效性仍需进一步验证 |
 
 样本和任务专用脚本保存在本地案例目录中。按需选择现有工具；只有重复使用证明有必要时，才增加共享代码。
 
 ## 方法案例
 
-以下脱敏参考按需读取，说明关键决策与验证边界。私有证据和游戏资产未随库分发；三个案例不等于三次独立冷启动基准测试。
+以下脱敏参考按需读取，说明关键决策与验证边界。私有证据和游戏资产未随库分发；这些案例不等于独立冷启动基准测试。
 
 - [Unity / Spine 互动](skills/game-analysis/references/cases/unity-2d-interaction.md)：帧与纹理页绑定、阶段互动。
 - [Unreal 角色动作](skills/game-analysis/references/cases/unreal-character-actions.md)：动画映射与附件切换。
 - [自研引擎战斗](skills/game-analysis/references/cases/custom-engine-combat.md)：输入缓冲、根位移与共享骨架变体。
+- [Source 2 射击游戏动画图](skills/game-analysis/references/cases/source2-shooter-animgraph.md)：多层状态图、次级布料物理、跨层疏漏排查与大阵容变体扩展。
 
 ## 方法
 

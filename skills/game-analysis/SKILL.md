@@ -37,11 +37,11 @@ Record **algorithms, data semantics, parameter origins, execution order and reta
 
 Static dependencies can constrain ordering without proving the runtime schedule. Matching formulas alone is insufficient.
 
-For reconstructions, use the [pipeline coverage record](references/field-guide.md#check-pipeline-coverage). Record missing inputs and substitutions, their effects and evidence. A working fallback is not a recovered target value.
+For reconstructions, use the [pipeline coverage record](references/field-guide.md#check-pipeline-coverage). Record missing inputs, non-empty unconsumed source fields and substitutions, their effects and evidence. A working fallback is not a recovered target value.
 
 ## 4. Validate independently
 
-Establish the contract from target evidence before judging the reconstruction. Use an independent reference and state its limits. Choose checks that distinguish competing explanations, hold unrelated conditions constant and measure the requested result. Successful execution or visual similarity alone does not establish equivalence.
+Establish the contract from target evidence before judging the reconstruction. Use an independent reference and state its limits. Choose checks that distinguish competing explanations, hold unrelated conditions constant and measure the requested result. Pair safety ceilings with responsiveness or motion floors, and assert raw evaluated invariants across interacting layers rather than only re-checking subsets selected by the implementation. Successful execution or visual similarity alone does not establish equivalence.
 
 Preserve reference inputs, candidate versions and comparison conditions. Attribute improvements only through matched comparisons; lower output error can conceal compensating mistakes.
 
@@ -70,6 +70,7 @@ Read the relevant sections of the [field guide](references/field-guide.md) when 
 For focused follow-ups, read the applicable guidance:
 
 - Animated assets, interactive illustrations or action systems: [animation and interaction reconstruction](references/field-guide.md#animation-and-interaction-reconstruction).
+- Cross-layer omissions, secondary motion or multi-variant scaling: [audit cross-layer omissions and large-roster variants](references/field-guide.md#audit-cross-layer-omissions-and-large-roster-variants).
 - Visible defects or incomplete anti-aliasing: [diagnose the final image](references/field-guide.md#diagnose-the-final-image).
 - Quality upgrades or additional characters and outfits: [verify assets and variant contracts](references/field-guide.md#verify-assets-and-variant-contracts).
 - Requested pipeline, pose or behavior debugging: [inspect executed work](references/field-guide.md#inspect-executed-work).

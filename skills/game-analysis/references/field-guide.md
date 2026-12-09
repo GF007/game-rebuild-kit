@@ -77,7 +77,7 @@ Use the relevant subsections when the requested reconstruction depends on animat
 
 Identify the actual representation and format/runtime version before choosing a playback path. Trace frame references, texture pages, geometry and pivots for sprite animation; tracks, skeletons, rest/bind transforms, constraints and attachments for skeletal animation. Check the references actually consumed, including bones first used by a new variant. Shared names do not establish identity or compatibility.
 
-Interpret empty tracks and default values using the source format. Record the dependency order and clocks for sampling, blending, constraints, attachment evaluation and timed events. Determine which system owns each component of world displacement: animation, controller or physics. Check loops, direction changes and transition poses where applicable, using source-supported expectations rather than universal angle, distance or foot-height thresholds.
+Interpret empty tracks, additive reference frames (skeleton-relative versus clip-frame-0) and bind-pose origin defaults using the source format. Record the dependency order and clocks for sampling, blending, constraints, attachment evaluation, secondary motion and timed events. Resolve post-graph constraints and attachments by hierarchy and calibrated rest offsets rather than variant-name whitelists or arbitrary distance cutoffs. Determine which system owns each component of world displacement—animation root motion, controller or physics—and source movement, friction, camera-sequence and collision parameters from target data tables or curves before fitting; share one geometry source between rendered world obstacles and movement or camera collision. Check loops, direction changes and transition poses where applicable, using source-supported expectations rather than universal angle, distance or foot-height thresholds.
 
 ### Recover behavior transitions
 
@@ -92,6 +92,17 @@ Choose a representative end-to-end behavior that exercises the important data an
 Combine state/event traces and numerical checks with visual inspection. Record which objects, behaviors and intervals were exercised; distinguish inventory, decode/load checks and behavioral coverage. After fixing a shared-contract defect, check the affected family before applying the correction more broadly.
 
 Expand through matching contracts, keeping new branches and unresolved variants explicit. Recheck resource lifetime and switching behavior as the collection grows. Early inventory and diversity probes remain useful; expansion does not require exhaustive testing of every possible combination or an unrelated precision target.
+
+### Audit cross-layer omissions and large-roster variants
+
+Before closing an animation, physics or multi-variant reconstruction, run a focused omission pass designed to catch systemic blind spots rather than only re-testing previously reported bugs:
+
+- **Unconsumed-schema diff:** log non-empty source fields present in target physics, animation or data tables (such as collision masks, friction, bend or soft-skinning offsets, camera sequences and variant overrides) that the reconstruction does not yet consume. Classify each gap as intentionally excluded or open.
+- **Static anti-pattern scan:** audit runtime code for variant-name hardcoding, silent defensive early-returns or wrong-type mask fallbacks that hide broken states, debug or preview shortcuts left wired to player controls, and state-string read/write spelling mismatches.
+- **Paired opposing checks:** pair every safety or stability ceiling with an expressiveness or responsiveness floor so fixes do not overfit one side (for example, zero cloth penetration paired with active run displacement and post-stop follow-through velocity; zero attachment gap paired with active yaw/pitch aim displacement; smooth transition continuity paired with bounded cancel latency).
+- **Bounded cross-layer matrix:** exercise targeted `locomotion × action × camera` intersections (entry, mid-phase, late-phase, exit and cancel windows plus cross-layer suppression tags on both entry and exit edges) rather than isolated single states alone.
+- **Non-tautological roster sweeps:** assert raw evaluated world invariants across every delivered variant (such as all weapon-like root bones against grip hands, live reload and fire clip execution, head-framing camera targets against live head height, and on-demand lazy loading with resource eviction under each promised launch protocol) instead of verifying only subsets already accepted by internal lookup lists.
+- **Visual contact sheets and backend limits:** pair quantitative checks with rendered multi-variant contact sheets to catch alternate bodygroups, emissive overlays or framing misses, and verify backend or protocol constraints (such as `1 px` line-width clamping on some GPU backends or direct-file `fetch` restrictions).
 
 ## Diagnose the final image
 
@@ -174,3 +185,4 @@ Read an example only when its failure pattern or decision is relevant. These san
 - [Unity / Spine interaction](cases/unity-2d-interaction.md): frame/page bindings, interaction stages and variant expansion.
 - [Unreal character actions](cases/unreal-character-actions.md): animation mappings, attachment changes and pose inspection.
 - [Custom-engine combat](cases/custom-engine-combat.md): input buffering, transition timing, root motion and shared-rig variants.
+- [Source 2 shooter animation graph](cases/source2-shooter-animgraph.md): layered state graphs, secondary cloth physics, cross-layer omission audits and large-roster variant scaling.
