@@ -19,8 +19,9 @@ This release provides an agent skill and worked examples. Universal one-click au
 | Case B · MH xx | Unreal character actions, weapon attachments, states and render pipeline | [Open HTML](https://game-rebuild-study-b.pages.dev/) |
 | Case C · 燕云 xx | Custom engine: 10-weapon actions, outfits, qinggong and state inspection | [Open HTML](https://game-rebuild-study-c.pages.dev/) |
 | Case D · jiao力xx | Voxel destruction and construction, material/mesh inspection, procedural character states | [Open HTML](https://game-rebuild-study-d.pages.dev/) |
+| Case E · DL xx | Source 2 / AnimGraph2 study: 42 characters loaded on demand, shooting/reloading, live state graphs and material inspection | [Open HTML](https://game-rebuild-study-e.pages.dev/) |
 
-Cases A–D use abbreviated labels for independent, unofficial learning and technical research. Third-party content remains the property of its respective rights holders; no commercial-use permission or complete native-game equivalence is implied.
+Cases A–E use abbreviated labels for independent, unofficial learning and technical research. Third-party content remains the property of its respective rights holders; no commercial-use permission or complete native-game equivalence is implied.
 
 <details open>
 <summary><strong>Azur Promilia — live pipeline inspection</strong></summary>

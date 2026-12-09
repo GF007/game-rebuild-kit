@@ -19,8 +19,9 @@
 | Case B · MH xx | Unreal 角色动作、武器附件、状态与渲染管线 | [打开 HTML](https://game-rebuild-study-b.pages.dev/) |
 | Case C · 燕云 xx | 自研引擎：10 种武器动作、服装、轻功与状态检查 | [打开 HTML](https://game-rebuild-study-c.pages.dev/) |
 | Case D · jiao力xx | 体素破坏与造桥、材质/网格检查、程序化角色状态 | [打开 HTML](https://game-rebuild-study-d.pages.dev/) |
+| Case E · DL xx | Source 2 / AnimGraph2 研究：42 个角色按需加载、射击与换弹、实时状态图和材质检查 | [打开 HTML](https://game-rebuild-study-e.pages.dev/) |
 
-Case A–D 使用简称，均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表完整原游戏等价性验证。
+Case A–E 使用简称，均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表完整原游戏等价性验证。
 
 <details open>
 <summary><strong>Azur Promilia — 实时管线检查</strong></summary>
