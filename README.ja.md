@@ -9,47 +9,52 @@
 
 このリリースに含まれるのは、エージェント用スキルと実例です。あらゆるゲームに対応するワンクリックでの自動化と完全な再構築は、引き続きプロジェクトの目標です。
 
-## ケース
+## ケース紹介
 
-| ケース | 焦点 | オンラインデモ |
-|---|---|---|
-| Azur Promilia | リアルタイムのレンダーパイプライン検査 | [HTMLを開く](https://promilia-character-study.pages.dev/?character=skin-1010101) |
-| Remielle / ZZZ | アニメーション、二次モーション、多段パスレンダリング | [HTMLを開く](https://remielle-motion-study.pages.dev/) |
-| Case A · 棕尘 xx | Unity SpriteAtlas シーン、Spine インタラクション、スケルトン／バインドの可視化 | [HTMLを開く](https://game-rebuild-study-a.pages.dev/) |
-| Case B · MH xx | Unreal キャラクター動作、武器アタッチメント、状態とレンダーパイプライン | [HTMLを開く](https://game-rebuild-study-b.pages.dev/) |
-| Case C · 燕云 xx | 独自エンジン：10種の武器動作、衣装、軽功と状態ワークベンチ | [HTMLを開く](https://game-rebuild-study-c.pages.dev/) |
-| Case D · jiao力xx | ボクセル破壊・地形生成、材質／メッシュ検査、プロシージャルなキャラクター状態 | [HTMLを開く](https://game-rebuild-study-d.pages.dev/) |
-| Case E · DL xx | Source 2 / AnimGraph2 の研究：42 キャラクターのオンデマンド読み込み、射撃・リロード、リアルタイム状態グラフと材質検査 | [HTMLを開く](https://game-rebuild-study-e.pages.dev/) |
+動画で成果を確認し、ワークベンチを操作できます。動画は収録時の一例で、デモは更新される場合があります。
 
-Case A–E は略称を用いた独立・非公式の学習／技術研究デモです。第三者コンテンツの権利は各権利者に帰属し、商用利用の許諾や元のゲームとの完全な同等性を示すものではありません。
-
-<details open>
-<summary><strong>Azur Promilia — リアルタイムのパイプライン検査</strong></summary>
+### 注目のデモ · リアルタイムレンダーパイプライン
 
 https://github.com/user-attachments/assets/f7a09f37-7677-445d-859e-5addb5d745da
 
-26.5秒 · 4K · 25 fps · 音声なし
+26.5 秒 · 4K · 25 fps · 無音 · 静止キャラクター／衣装 13 種
 
-**焦点：** RenderDocのようにステージをたどり、カメラを動かしながらバッファを確認。ネイティブ／ZZZのポストプロセスを切り替えられます。
+### レンダリングと画質
 
-**範囲：** 再構築したレンダラー。13種類の静止キャラクター／衣装バリエーションと、リアルタイムのカメラ操作・バッファ更新に対応。
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://promilia-character-study.pages.dev/?character=skin-1010101"><img src="media/showcase/promilia.webp" alt="Azur Promilia" width="100%"></a><br><strong>Azur Promilia</strong><br>再構築した描画段階を切り替え、カメラ操作中のバッファを確認。<br><a href="https://promilia-character-study.pages.dev/?character=skin-1010101">デモを開く</a></td>
+<td width="50%" valign="top"><a href="https://remielle-motion-study.pages.dev/"><img src="media/character-debug.webp" alt="Remielle / ZZZ" width="100%"></a><br><strong>Remielle / ZZZ</strong><br>MRT0／MRT3 や Bloom の5つの同期表示。パラメータはフィッティング値で、ネイティブとの同等性は未検証。<br><a href="https://remielle-motion-study.pages.dev/">デモを開く</a> · <a href="media/character-debug-1080p.mp4?raw=1">MP4をダウンロード</a></td>
+</tr>
+</table>
 
 <details>
-<summary><strong>Remielle / ZZZ — キャラクターアニメーション、二次モーション、多段パスレンダリング</strong></summary>
-
-[![最終合成、リグとモーション、キャラクターカラー、ノーマルバッファ、ブルームの5つの同期ビューで表示したキャラクター。](media/character-debug.webp)](https://remielle-motion-study.pages.dev/)
+<summary><strong>Remielle / ZZZ · デモ動画</strong> · 16 s · 1080p · 30 fps</summary>
 
 https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 
-16秒 · 1080p · 30 fps · [MP4をダウンロード](media/character-debug-1080p.mp4)
-
-**焦点：** 5つの同期ビュー：最終合成、リグ／モーション、キャラクターカラー（MRT0）、格納されたノーマルRGB（MRT3）、2倍ゲインのブルーム。
-
-**範囲：** フィッティング値を使用したパッケージベースの再構築。ネイティブ版ゲームとの同等性は未検証です。
-
 </details>
+
+### キャラクターとアクション
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Unreal の動作、武器アタッチメント、状態と描画パイプライン。<br><a href="https://game-rebuild-study-b.pages.dev/">デモを開く</a> · <a href="media/showcase/case-b.mp4?raw=1">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>独自エンジンの戦闘、武器切り替え、衣装、移動と状態表示。<br><a href="https://game-rebuild-study-c.pages.dev/">デモを開く</a> · <a href="media/showcase/case-c.mp4?raw=1">MP4をダウンロード</a></td>
+</tr>
+<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>Source 2 / AnimGraph2、キャラクターのオンデマンド読込と射撃・状態表示。<br>キャラクターを切り替え、アニメーション状態とマテリアルを確認。<br><a href="https://game-rebuild-study-e.pages.dev/">デモを開く</a> · <a href="media/showcase/case-e.mp4?raw=1">MP4をダウンロード</a></td></tr>
+</table>
+
+### シーンとインタラクション
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-a.pages.dev/"><img src="media/showcase/case-a.webp" alt="Case A · 棕尘 xx" width="100%"></a><br><strong>Case A · 棕尘 xx</strong><br>Unity SpriteAtlas シーン、Spine インタラクション、リグを検査。<br><a href="https://game-rebuild-study-a.pages.dev/">デモを開く</a> · <a href="media/showcase/case-a.mp4?raw=1">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-d.pages.dev/"><img src="media/showcase/case-d.webp" alt="Case D · jiao力xx" width="100%"></a><br><strong>Case D · jiao力xx</strong><br>ボクセル破壊、建造とマテリアルを検査。<br><a href="https://game-rebuild-study-d.pages.dev/">デモを開く</a> · <a href="media/showcase/case-d.mp4?raw=1">MP4をダウンロード</a></td>
+</tr>
+</table>
+
+Case A–E は独立した非公式の学習・技術研究デモです。第三者コンテンツの権利は各権利者に帰属し、商用利用の許諾や元のゲームとの完全な同等性を示すものではありません。
 
 ## 得られる成果物
 

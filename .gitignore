@@ -45,3 +45,9 @@ Thumbs.db
 /media/*
 !/media/character-debug.webp
 !/media/character-debug-1080p.mp4
+
+# Case showcase: curated posters and compressed recordings only.
+!/media/showcase/
+!/media/showcase/README.md
+!/media/showcase/*.webp
+!/media/showcase/*.mp4

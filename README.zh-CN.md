@@ -9,47 +9,52 @@
 
 当前版本提供 AI 代理技能和研究案例。面向任意游戏的一键自动化与完整还原仍是项目目标。
 
-## 案例
+## 案例展示
 
-| 案例 | 重点 | 在线演示 |
-|---|---|---|
-| Azur Promilia | 实时渲染管线检查 | [打开 HTML](https://promilia-character-study.pages.dev/?character=skin-1010101) |
-| Remielle / ZZZ | 动画、次级运动、多 pass 渲染 | [打开 HTML](https://remielle-motion-study.pages.dev/) |
-| Case A · 棕尘 xx | Unity SpriteAtlas 场景、Spine 互动与骨骼/网格绑定检查 | [打开 HTML](https://game-rebuild-study-a.pages.dev/) |
-| Case B · MH xx | Unreal 角色动作、武器附件、状态与渲染管线 | [打开 HTML](https://game-rebuild-study-b.pages.dev/) |
-| Case C · 燕云 xx | 自研引擎：10 种武器动作、服装、轻功与状态检查 | [打开 HTML](https://game-rebuild-study-c.pages.dev/) |
-| Case D · jiao力xx | 体素破坏与造桥、材质/网格检查、程序化角色状态 | [打开 HTML](https://game-rebuild-study-d.pages.dev/) |
-| Case E · DL xx | Source 2 / AnimGraph2 研究：42 个角色按需加载、射击与换弹、实时状态图和材质检查 | [打开 HTML](https://game-rebuild-study-e.pages.dev/) |
+先看视频，再打开工作台体验。视频展示录制时的功能片段，页面更新后可能有所变化。
 
-Case A–E 使用简称，均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表完整原游戏等价性验证。
-
-<details open>
-<summary><strong>Azur Promilia — 实时管线检查</strong></summary>
+### 精选演示 · 实时渲染管线检查
 
 https://github.com/user-attachments/assets/f7a09f37-7677-445d-859e-5addb5d745da
 
-26.5 秒 · 4K · 25 fps · 无声
+26.5 秒 · 4K · 25 fps · 无声 · 13 个静态角色／服装变体
 
-**重点：** 类似 RenderDoc 的检查方式：拖动阶段滑条，移动相机查看实时缓冲，切换原生／ZZZ 后处理。
+### 渲染与画质
 
-**范围：** 重建渲染器，包含 13 个静态角色／服装变体，支持实时相机与缓冲更新。
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://promilia-character-study.pages.dev/?character=skin-1010101"><img src="media/showcase/promilia.webp" alt="Azur Promilia" width="100%"></a><br><strong>Azur Promilia</strong><br>拖动重建管线阶段，移动相机并查看实时缓冲。<br><a href="https://promilia-character-study.pages.dev/?character=skin-1010101">在线体验</a></td>
+<td width="50%" valign="top"><a href="https://remielle-motion-study.pages.dev/"><img src="media/character-debug.webp" alt="Remielle / ZZZ" width="100%"></a><br><strong>Remielle / ZZZ</strong><br>对照动画、MRT0／MRT3 与 Bloom 五个同步视图；参数拟合，尚未核验原生等价。<br><a href="https://remielle-motion-study.pages.dev/">在线体验</a> · <a href="media/character-debug-1080p.mp4?raw=1">下载 MP4</a></td>
+</tr>
+</table>
 
 <details>
-<summary><strong>Remielle / ZZZ — 角色动画、次级运动与多 pass 渲染</strong></summary>
-
-[![同一角色的五个同步视图：最终合成、骨骼与动作、角色颜色、法线缓冲和 Bloom。](media/character-debug.webp)](https://remielle-motion-study.pages.dev/)
+<summary><strong>Remielle / ZZZ · 演示视频</strong> · 16 s · 1080p · 30 fps</summary>
 
 https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 
-16 秒 · 1080p · 30 fps · [下载 MP4](media/character-debug-1080p.mp4)
-
-**重点：** 五个同步视图：最终合成、骨骼／动作、角色颜色（MRT0）、存储的法线 RGB（MRT3）和 2 倍增益的 Bloom。
-
-**范围：** 基于发行包的重建并使用拟合参数；尚未核验与原生游戏等价。
-
 </details>
+
+### 角色与动作
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>体验 Unreal 角色动作、武器附件、状态与渲染管线。<br><a href="https://game-rebuild-study-b.pages.dev/">在线体验</a> · <a href="media/showcase/case-b.mp4?raw=1">下载 MP4</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>体验自研引擎战斗、武器切换、服装、轻功与状态检查。<br><a href="https://game-rebuild-study-c.pages.dev/">在线体验</a> · <a href="media/showcase/case-c.mp4?raw=1">下载 MP4</a></td>
+</tr>
+<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>查看 Source 2 / AnimGraph2，角色按需加载、射击换弹与实时状态图。<br>切换角色，观察动画状态与材质缓冲。<br><a href="https://game-rebuild-study-e.pages.dev/">在线体验</a> · <a href="media/showcase/case-e.mp4?raw=1">下载 MP4</a></td></tr>
+</table>
+
+### 场景与互动
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-a.pages.dev/"><img src="media/showcase/case-a.webp" alt="Case A · 棕尘 xx" width="100%"></a><br><strong>Case A · 棕尘 xx</strong><br>查看 Unity SpriteAtlas 场景、Spine 互动与骨骼绑定。<br><a href="https://game-rebuild-study-a.pages.dev/">在线体验</a> · <a href="media/showcase/case-a.mp4?raw=1">下载 MP4</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-d.pages.dev/"><img src="media/showcase/case-d.webp" alt="Case D · jiao力xx" width="100%"></a><br><strong>Case D · jiao力xx</strong><br>体验体素破坏、建造和材质检查。<br><a href="https://game-rebuild-study-d.pages.dev/">在线体验</a> · <a href="media/showcase/case-d.mp4?raw=1">下载 MP4</a></td>
+</tr>
+</table>
+
+Case A–E 均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表与原游戏完全等价。
 
 ## 最终能交付什么
 
