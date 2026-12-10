@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/f7a09f37-7677-445d-859e-5addb5d745da
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://promilia-character-study.pages.dev/?character=skin-1010101"><img src="media/showcase/promilia.webp" alt="Azur Promilia" width="100%"></a><br><strong>Azur Promilia</strong><br>再構築した描画段階を切り替え、カメラ操作中のバッファを確認。<br><a href="https://promilia-character-study.pages.dev/?character=skin-1010101">デモを開く</a></td>
-<td width="50%" valign="top"><a href="https://remielle-motion-study.pages.dev/"><img src="media/character-debug.webp" alt="Remielle / ZZZ" width="100%"></a><br><strong>Remielle / ZZZ</strong><br>MRT0／MRT3 や Bloom の5つの同期表示。パラメータはフィッティング値で、ネイティブとの同等性は未検証。<br><a href="https://remielle-motion-study.pages.dev/">デモを開く</a> · <a href="media/character-debug-1080p.mp4?raw=1">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://remielle-motion-study.pages.dev/"><img src="media/character-debug.webp" alt="Remielle / ZZZ" width="100%"></a><br><strong>Remielle / ZZZ</strong><br>MRT0／MRT3 や Bloom の5つの同期表示。パラメータはフィッティング値で、ネイティブとの同等性は未検証。<br><a href="https://remielle-motion-study.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/character-debug-1080p.mp4">MP4をダウンロード</a></td>
 </tr>
 </table>
 
@@ -39,18 +39,18 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Unreal の動作、武器アタッチメント、状態と描画パイプライン。<br><a href="https://game-rebuild-study-b.pages.dev/">デモを開く</a> · <a href="media/showcase/case-b.mp4?raw=1">MP4をダウンロード</a></td>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>独自エンジンの戦闘、武器切り替え、衣装、移動と状態表示。<br><a href="https://game-rebuild-study-c.pages.dev/">デモを開く</a> · <a href="media/showcase/case-c.mp4?raw=1">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Unreal の動作、武器アタッチメント、状態と描画パイプライン。<br><a href="https://game-rebuild-study-b.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>独自エンジンの戦闘、武器切り替え、衣装、移動と状態表示。<br><a href="https://game-rebuild-study-c.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">MP4をダウンロード</a></td>
 </tr>
-<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>Source 2 / AnimGraph2、キャラクターのオンデマンド読込と射撃・状態表示。<br>キャラクターを切り替え、アニメーション状態とマテリアルを確認。<br><a href="https://game-rebuild-study-e.pages.dev/">デモを開く</a> · <a href="media/showcase/case-e.mp4?raw=1">MP4をダウンロード</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>Source 2 / AnimGraph2、キャラクターのオンデマンド読込と射撃・状態表示。<br>キャラクターを切り替え、アニメーション状態とマテリアルを確認。<br><a href="https://game-rebuild-study-e.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-e.mp4">MP4をダウンロード</a></td></tr>
 </table>
 
 ### シーンとインタラクション
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-a.pages.dev/"><img src="media/showcase/case-a.webp" alt="Case A · 棕尘 xx" width="100%"></a><br><strong>Case A · 棕尘 xx</strong><br>Unity SpriteAtlas シーン、Spine インタラクション、リグを検査。<br><a href="https://game-rebuild-study-a.pages.dev/">デモを開く</a> · <a href="media/showcase/case-a.mp4?raw=1">MP4をダウンロード</a></td>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-d.pages.dev/"><img src="media/showcase/case-d.webp" alt="Case D · jiao力xx" width="100%"></a><br><strong>Case D · jiao力xx</strong><br>ボクセル破壊、建造とマテリアルを検査。<br><a href="https://game-rebuild-study-d.pages.dev/">デモを開く</a> · <a href="media/showcase/case-d.mp4?raw=1">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-a.pages.dev/"><img src="media/showcase/case-a.webp" alt="Case A · 棕尘 xx" width="100%"></a><br><strong>Case A · 棕尘 xx</strong><br>Unity SpriteAtlas シーン、Spine インタラクション、リグを検査。<br><a href="https://game-rebuild-study-a.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-a.mp4">MP4をダウンロード</a></td>
+<td width="50%" valign="top"><a href="https://game-rebuild-study-d.pages.dev/"><img src="media/showcase/case-d.webp" alt="Case D · jiao力xx" width="100%"></a><br><strong>Case D · jiao力xx</strong><br>ボクセル破壊、建造とマテリアルを検査。<br><a href="https://game-rebuild-study-d.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-d.mp4">MP4をダウンロード</a></td>
 </tr>
 </table>
 

@@ -9,3 +9,5 @@ These are silent, compressed workbench recordings for the repository case galler
 | `promilia.webp` | Still frame from the existing featured pipeline video. |
 
 Use neutral case labels, retain the linked demos, and update the three README galleries together when replacing a recording.
+
+The download links point to the current published branch on `raw.githubusercontent.com`; update them in all three galleries if that branch changes.
