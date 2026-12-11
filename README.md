@@ -13,34 +13,37 @@ This release provides an agent skill and worked examples. Universal one-click au
 
 Watch the workbenches in action, then explore the interactive demos. Videos are samples captured at a point in time; the live demo may have changed.
 
-### Featured · live render-pipeline inspection
-
-https://github.com/user-attachments/assets/f7a09f37-7677-445d-859e-5addb5d745da
-
-26.5 s · 4K · 25 fps · silent · 13 static character and outfit variants
-
 ### Rendering and image quality
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://promilia-character-study.pages.dev/?character=skin-1010101"><img src="media/showcase/promilia.webp" alt="Azur Promilia" width="100%"></a><br><strong>Azur Promilia</strong><br>Scrub reconstructed render stages and inspect live buffers while moving the camera.<br><a href="https://promilia-character-study.pages.dev/?character=skin-1010101">Live demo</a></td>
-<td width="50%" valign="top"><a href="https://remielle-motion-study.pages.dev/"><img src="media/character-debug.webp" alt="Remielle / ZZZ" width="100%"></a><br><strong>Remielle / ZZZ</strong><br>Compare five synchronized views including MRT0 / MRT3 and bloom; parameters are fitted and native equivalence is unverified.<br><a href="https://remielle-motion-study.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/character-debug-1080p.mp4">Download MP4</a></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<details>
-<summary><strong>Remielle / ZZZ · Demo video</strong> · 16 s · 1080p · 30 fps</summary>
+https://github.com/user-attachments/assets/f7a09f37-7677-445d-859e-5addb5d745da
+
+<strong>Azur Promilia</strong><br>Scrub reconstructed render stages and inspect live buffers while moving the camera.<br>26.5 s · 4K · 25 fps · silent · 13 static character and outfit variants<br><a href="https://promilia-character-study.pages.dev/?character=skin-1010101">Live demo</a></td>
+<td width="50%" valign="top">
 
 https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 
-</details>
+<strong>Remielle / ZZZ</strong><br>Compare five synchronized views including MRT0 / MRT3 and bloom; parameters are fitted and native equivalence is unverified.<br><a href="https://remielle-motion-study.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/character-debug-1080p.mp4">Download MP4</a></td>
+</tr>
+</table>
 
 ### Characters and actions
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Explore Unreal actions, weapon attachments, animation states and the render pipeline.<br><a href="https://game-rebuild-study-b.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">Download MP4</a></td>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>Try custom-engine combat, weapon changes, outfits, traversal and state inspection.<br><a href="https://game-rebuild-study-c.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">Download MP4</a></td>
+<td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/c4a2fc7e-fd03-49ae-aadf-b6264d3e1ed2
+
+<strong>Case B · MH xx</strong><br>Explore Unreal actions, weapon attachments, animation states and the render pipeline.<br><a href="https://game-rebuild-study-b.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">Download MP4</a></td>
+<td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/2ccfd526-7a6c-4d65-af4c-0941c6202ab2
+
+<strong>Case C · 燕云 xx</strong><br>Try custom-engine combat, weapon changes, outfits, traversal and state inspection.<br><a href="https://game-rebuild-study-c.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">Download MP4</a></td>
 </tr>
 </table>
 
@@ -48,8 +51,16 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-a.pages.dev/"><img src="media/showcase/case-a.webp" alt="Case A · 棕尘 xx" width="100%"></a><br><strong>Case A · 棕尘 xx</strong><br>Inspect a Unity SpriteAtlas scene, Spine interactions and rig bindings.<br><a href="https://game-rebuild-study-a.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-a.mp4">Download MP4</a></td>
-<td width="50%" valign="top"><a href="https://game-rebuild-study-d.pages.dev/"><img src="media/showcase/case-d.webp" alt="Case D · jiao力xx" width="100%"></a><br><strong>Case D · jiao力xx</strong><br>Experiment with voxel destruction, construction and material inspection.<br><a href="https://game-rebuild-study-d.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-d.mp4">Download MP4</a></td>
+<td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/1e601946-2240-4420-a23a-283adea5d257
+
+<strong>Case A · 棕尘 xx</strong><br>Inspect a Unity SpriteAtlas scene, Spine interactions and rig bindings.<br><a href="https://game-rebuild-study-a.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-a.mp4">Download MP4</a></td>
+<td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/742ea6ad-371d-4496-b8fb-835f18228b50
+
+<strong>Case D · jiao力xx</strong><br>Experiment with voxel destruction, construction and material inspection.<br><a href="https://game-rebuild-study-d.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-d.mp4">Download MP4</a></td>
 </tr>
 </table>
 
