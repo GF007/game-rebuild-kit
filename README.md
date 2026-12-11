@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
-**Vision: analyze any game in one click and reconstruct its full implementation.**
+** analyze any game in one click and reconstruct its full implementation.**
 
 - **Analyze:** trace the algorithms, data relationships and execution flow behind game behavior.
 - **Reconstruct:** reproduce game systems from recovered evidence, covering logic, animation, physics and rendering.
