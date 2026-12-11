@@ -42,7 +42,6 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 <td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Explore Unreal actions, weapon attachments, animation states and the render pipeline.<br><a href="https://game-rebuild-study-b.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">Download MP4</a></td>
 <td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>Try custom-engine combat, weapon changes, outfits, traversal and state inspection.<br><a href="https://game-rebuild-study-c.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">Download MP4</a></td>
 </tr>
-<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>Inspect Source 2 / AnimGraph2, on-demand characters, shooting and live state graphs.<br>Switch characters to inspect animation states and material buffers.<br><a href="https://game-rebuild-study-e.pages.dev/">Live demo</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-e.mp4">Download MP4</a></td></tr>
 </table>
 
 ### Scenes and interaction
@@ -54,7 +53,7 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 </tr>
 </table>
 
-Cases A–E are independent, unofficial demonstrations for learning and technical research. Third-party content belongs to its respective rights holders; no commercial-use permission or complete equivalence to the original game is implied.
+Cases A–D are independent, unofficial demonstrations for learning and technical research. Third-party content belongs to its respective rights holders; no commercial-use permission or complete equivalence to the original game is implied.
 
 ## What you can get
 

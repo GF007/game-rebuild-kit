@@ -42,7 +42,6 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 <td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>体验 Unreal 角色动作、武器附件、状态与渲染管线。<br><a href="https://game-rebuild-study-b.pages.dev/">在线体验</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">下载 MP4</a></td>
 <td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>体验自研引擎战斗、武器切换、服装、轻功与状态检查。<br><a href="https://game-rebuild-study-c.pages.dev/">在线体验</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">下载 MP4</a></td>
 </tr>
-<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>查看 Source 2 / AnimGraph2，角色按需加载、射击换弹与实时状态图。<br>切换角色，观察动画状态与材质缓冲。<br><a href="https://game-rebuild-study-e.pages.dev/">在线体验</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-e.mp4">下载 MP4</a></td></tr>
 </table>
 
 ### 场景与互动
@@ -54,7 +53,7 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 </tr>
 </table>
 
-Case A–E 均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表与原游戏完全等价。
+Case A–D 均为独立、非官方的学习与技术研究演示。第三方内容的权利归各自权利方，不提供商业使用授权，也不代表与原游戏完全等价。
 
 ## 最终能交付什么
 

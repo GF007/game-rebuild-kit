@@ -42,7 +42,6 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 <td width="50%" valign="top"><a href="https://game-rebuild-study-b.pages.dev/"><img src="media/showcase/case-b.webp" alt="Case B · MH xx" width="100%"></a><br><strong>Case B · MH xx</strong><br>Unreal の動作、武器アタッチメント、状態と描画パイプライン。<br><a href="https://game-rebuild-study-b.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-b.mp4">MP4をダウンロード</a></td>
 <td width="50%" valign="top"><a href="https://game-rebuild-study-c.pages.dev/"><img src="media/showcase/case-c.webp" alt="Case C · 燕云 xx" width="100%"></a><br><strong>Case C · 燕云 xx</strong><br>独自エンジンの戦闘、武器切り替え、衣装、移動と状態表示。<br><a href="https://game-rebuild-study-c.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-c.mp4">MP4をダウンロード</a></td>
 </tr>
-<tr><td width="50%" valign="top"><a href="https://game-rebuild-study-e.pages.dev/"><img src="media/showcase/case-e.webp" alt="Case E · DL xx" width="100%"></a></td><td width="50%" valign="top"><strong>Case E · DL xx</strong><br>Source 2 / AnimGraph2、キャラクターのオンデマンド読込と射撃・状態表示。<br>キャラクターを切り替え、アニメーション状態とマテリアルを確認。<br><a href="https://game-rebuild-study-e.pages.dev/">デモを開く</a> · <a href="https://raw.githubusercontent.com/GF007/game-rebuild-kit/refs/heads/codex/initial-draft/media/showcase/case-e.mp4">MP4をダウンロード</a></td></tr>
 </table>
 
 ### シーンとインタラクション
@@ -54,7 +53,7 @@ https://github.com/user-attachments/assets/8cbf6070-7972-499e-b3ca-66c94ba9ff7f
 </tr>
 </table>
 
-Case A–E は独立した非公式の学習・技術研究デモです。第三者コンテンツの権利は各権利者に帰属し、商用利用の許諾や元のゲームとの完全な同等性を示すものではありません。
+Case A–D は独立した非公式の学習・技術研究デモです。第三者コンテンツの権利は各権利者に帰属し、商用利用の許諾や元のゲームとの完全な同等性を示すものではありません。
 
 ## 得られる成果物
 
