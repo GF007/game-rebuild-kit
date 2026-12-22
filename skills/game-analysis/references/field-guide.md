@@ -104,6 +104,17 @@ Before closing an animation, physics or multi-variant reconstruction, run a focu
 - **Non-tautological roster sweeps:** assert raw evaluated world invariants across every delivered variant (such as all weapon-like root bones against grip hands, live reload and fire clip execution, head-framing camera targets against live head height, and on-demand lazy loading with resource eviction under each promised launch protocol) instead of verifying only subsets already accepted by internal lookup lists.
 - **Visual contact sheets and backend limits:** pair quantitative checks with rendered multi-variant contact sheets to catch alternate bodygroups, emissive overlays or framing misses, and verify backend or protocol constraints (such as `1 px` line-width clamping on some GPU backends or direct-file `fetch` restrictions).
 
+## Verify effects, audio and interactive fidelity
+
+Apply these checks when a reconstruction spans effects, audio, procedural rig modifiers or multi-archetype gameplay—areas where silent downgrades and superficial QA frequently mask broken pipelines:
+
+- **No silent downgrades or cosmetic shells:** prove real asset decoding, core runtime math and primary interactive behavior on one vertical slice before building elaborate inspector panels, node-graph chrome or status badges. Never silently substitute procedural oscillator/noise audio, duration-guessed anonymous clips, geometric heuristic bone masks or generic burst sprites while presenting them as recovered behavior. Surface unresolved slots, missing textures, unmapped control points or undecoded banks explicitly as `MISSING` or `To-verify` in both runtime UI and reports.
+- **Data-driven VFX and world-occluded trajectories:** drive emitters, control points, attachment sockets, flipbook atlases, blend/alpha modes and particle orientation spaces (camera-facing billboard, oriented quad, ribbon or mesh-particle local axes and surface-normal alignment) from compiled effect definitions rather than filename-keyword guesses. Raycast projectiles, beams and impact spawns against every rendered scene occluder (terrain, walls, cover and targets), not only target dummies, so impacts do not vanish inside or behind solid geometry.
+- **Real audio extraction and event routing:** decode original packed audio containers (including resident versus streamed banks and target codecs) and trace sound-event routing—round-robin pools, pitch/gain variance, bus hierarchy, voice limits and loop start/stop triggers—instead of synthesizing approximations. Account for browser user-gesture unlock and keep audio load failures observable rather than silently swallowed.
+- **Coordinate-space discipline for procedural rig overlays:** compute procedural aim offsets, recoil, look-at or lean deltas in character-root or world space before transforming into bone-local space. Adding raw Euler deltas directly onto arbitrary bone-local axes twists torsos and limbs across rigs whose bind axes differ. Recover native bone-weight masks and keyframe morph/shape tables from target data rather than hand-coding spatial heuristics.
+- **Heterogeneous archetype stress-test before batch scaling:** after one flagship subject passes end-to-end, test the generic extractor and runtime on 3–4 contrasting archetypes before scaling to a full roster (for example, hitscan versus beam versus melee, infinite-ammo/zero-magazine weapons where `ammoMax == 0`, zero-cloth versus dense-cloth rigs, or dual-form states). Fixing assumptions on contrasting edge cases prevents bulk-generating dozens of broken bundles.
+- **Anti-self-deception QA and built-in visual oracles:** never satisfy verification by invoking internal damage, effect or state-setter hooks directly instead of driving real user inputs (primary/secondary fire, hold/release, ADS + fire, movement + cancel, camera rotation). Do not treat `glErr == 0`, zero JS exceptions, `audioCtx.state === 'running'` or `activeParticles > 0` as visual pass; require viewport-projected visible pixel checks and direct visual inspection of captured screenshots or contact sheets. When the target provides serialized presets paired with official preview renders (such as character/outfit preset cards or reference replays), parse and load those presets into the reconstruction as automated 1:1 visual oracles.
+
 ## Diagnose the final image
 
 For visible defects, trace `source assets -> sampling -> post-processing -> composition -> screen display`. Inspect effective resources, state and intermediate outputs along the affected path before choosing a fix. An enabled anti-aliasing option does not establish final-image coverage.
@@ -146,6 +157,26 @@ Use the relevant parts for HTML/viewer deliverables; an inspector, dark backgrou
 - **Portable delivery:** build from declared runtime dependencies, including optional variants and their material paths. Check reference closure, archive contents and integrity, then launch the delivered entry point using only package contents in an isolated location or server. Detect reliance on development paths, browser caches or undeclared network resources. Exercise the default and representative additional paths. Report package-integrity and runtime-startup results separately; neither substitutes for the other.
 
 Verify every promised launch mode; direct-file and HTTP support are separate commitments. Bind validation to an artifact manifest or relevant hashes, the environment and exercised cases. Changes invalidate the checks whose assumptions they affect; rerun those checks and retain the scope of results not repeated.
+
+## Scope phased reconstructions and handovers
+
+When starting a large reconstruction, writing a task prompt for a fresh session or restarting a stalled effort, use a phased contract to prevent scope drift and low-fidelity shortcuts:
+
+- **Pre-prompt target reconnaissance:** run a quick read-only probe of the target directory before finalizing a plan or prompt. Confirm exact nested install paths, engine and version, scripting backend (unobfuscated managed assemblies or scripts versus IL2CPP or stripped native binaries), archive container and encryption state, built-in preset/render oracles and locally installed decoders or decompilers. Verified paths and readable code eliminate whole classes of guesswork upfront.
+- **Decompile-first Phase 0 specification:** when readable scripts or decompilable managed assemblies exist, mandate a read-only Phase 0 contract before writing any viewer or runtime code. Recover the target's exact data schemas and core algorithms—such as morph/blendshape keyframe interpolation, layered texture compositing, body/clothing alpha masks, bone remapping, state-machine guards or audio/VFX trigger tables—from source logic rather than inferring them from asset names.
+- **Four-phase execution cadence:** gate progress on verifiable checkpoints instead of jumping straight to full-roster generation:
+
+| Phase | Goal | Exit gate |
+|---|---|---|
+| Phase 0: Read-only spec | Inventory formats, code paths, schemas and target oracles; write no viewer code | Verified locator map, algorithm contract and explicit open unknowns |
+| Phase 1: Single vertical slice | Restore one flagship subject end-to-end with real assets, primary controls, audio/VFX and minimal UI | Real-input interactive check passes plus visually inspected screenshots |
+| Phase 2: Heterogeneous validation | Run the generic pipeline on 3–4 contrasting archetypes or built-in preset oracles | Shared assumptions and edge cases resolved at the pipeline layer, not per-subject patches |
+| Phase 3: Scale and workbench | Expand to the full catalog with lazy loading, resource eviction and diagnostic inspectors/exporters | Non-tautological roster sweep, contact sheets and clean packaged launch verified |
+
+- **Selective handover triage:** when handing off or restarting a partially broken effort in a clean session, explicitly partition prior artifacts into two buckets instead of inheriting everything or restarting from zero:
+  - *Keep (low-level plumbing):* verified archive/package readers, shader/audio/texture decoders and confirmed binary/format evidence.
+  - *Quarantine (do not patch):* flawed bulk bundles, filename/duration heuristic guessers, synthetic placeholder generators, shell-first UI built on stubbed backends and self-deceiving QA scripts.
+- **Embed explicit red lines in task prompts:** state non-negotiable rules upfront so a new session cannot silently cut corners—zero synthetic fallbacks disguised as recovered assets, explicit `MISSING` labeling for unresolved slots, pipeline-level root-cause fixes instead of per-entity hardcoding, real-input QA with mandatory screenshot inspection, and any host-environment safety constraints (such as keeping the target install read-only or avoiding unsafe browser-profile launch patterns).
 
 ## Choose the delivery checkpoint
 

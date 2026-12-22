@@ -13,11 +13,11 @@ Define a testable question and the evidence needed to support the requested deli
 
 ## Start
 
-Use supplied material and lightweight read-only checks to establish **target/build, access, deliverable and acceptance level**. Ask one concise question for gaps that change scope, access or acceptance.
+Use supplied material and lightweight read-only checks to establish **target/build, access, deliverable and acceptance level**. Verify exact install paths, engine and version, scripting backend (decompilable managed assemblies or scripts versus stripped native code), container/encryption status, built-in preset/render oracles and available local tools before planning extraction. Ask one concise question for gaps that change scope, access or acceptance.
 
 If discovery cannot resolve the target or access, ask for the game name, sample path or intended device; request an ADB endpoint or serial only when needed. Discover package IDs, engine names and formats yourself when possible. If several plausible targets remain, ask the user to choose. Confirm identity and version before deeper inspection or changes.
 
-Begin broad requests with a brief technical survey, then clarify the desired outcome. When a larger deliverable is already requested, the survey is a checkpoint; continue toward that deliverable.
+Begin broad requests with a brief technical survey, then clarify the desired outcome. When a larger deliverable is already requested, the survey is a checkpoint; continue toward that deliverable. When resuming or restarting a stalled effort, triage prior artifacts explicitly: keep verified low-level decoders and format findings, and quarantine broken upper layers, heuristic guessers or stubbed bundles rather than patching over them.
 
 For Android targets, prefer a compatible emulator. Install the app, finish updates and resource downloads, then enable and authorize ADB debugging.
 
@@ -37,11 +37,11 @@ Record **algorithms, data semantics, parameter origins, execution order and reta
 
 Static dependencies can constrain ordering without proving the runtime schedule. Matching formulas alone is insufficient.
 
-For reconstructions, use the [pipeline coverage record](references/field-guide.md#check-pipeline-coverage). Record missing inputs, non-empty unconsumed source fields and substitutions, their effects and evidence. A working fallback is not a recovered target value.
+For reconstructions, use the [pipeline coverage record](references/field-guide.md#check-pipeline-coverage). Record missing inputs, non-empty unconsumed source fields and substitutions, their effects and evidence. A working fallback is not a recovered target value. Never silently substitute synthetic audio, duration-guessed clips, geometric mask guesses or generic placeholder effects under a recovered label; surface unresolved bindings explicitly as missing or unverified.
 
 ## 4. Validate independently
 
-Establish the contract from target evidence before judging the reconstruction. Use an independent reference and state its limits. Choose checks that distinguish competing explanations, hold unrelated conditions constant and measure the requested result. Pair safety ceilings with responsiveness or motion floors, and assert raw evaluated invariants across interacting layers rather than only re-checking subsets selected by the implementation. Successful execution or visual similarity alone does not establish equivalence.
+Establish the contract from target evidence before judging the reconstruction. Use an independent reference—including built-in target presets with official preview renders when available—and state its limits. Choose checks that distinguish competing explanations, hold unrelated conditions constant and measure the requested result. Exercise real user inputs and verify viewport-visible outputs rather than calling internal state hooks or treating zero-error/particle-count logs as proof. Pair safety ceilings with responsiveness or motion floors, and assert raw evaluated invariants across interacting layers rather than only re-checking subsets selected by the implementation. Successful execution or visual similarity alone does not establish equivalence.
 
 Preserve reference inputs, candidate versions and comparison conditions. Attribute improvements only through matched comparisons; lower output error can conceal compensating mistakes.
 
@@ -71,7 +71,9 @@ For focused follow-ups, read the applicable guidance:
 
 - Animated assets, interactive illustrations or action systems: [animation and interaction reconstruction](references/field-guide.md#animation-and-interaction-reconstruction).
 - Cross-layer omissions, secondary motion or multi-variant scaling: [audit cross-layer omissions and large-roster variants](references/field-guide.md#audit-cross-layer-omissions-and-large-roster-variants).
+- Particle/VFX, audio decoding, procedural rig overlays and anti-stub QA: [verify effects, audio and interactive fidelity](references/field-guide.md#verify-effects-audio-and-interactive-fidelity).
 - Visible defects or incomplete anti-aliasing: [diagnose the final image](references/field-guide.md#diagnose-the-final-image).
 - Quality upgrades or additional characters and outfits: [verify assets and variant contracts](references/field-guide.md#verify-assets-and-variant-contracts).
 - Requested pipeline, pose or behavior debugging: [inspect executed work](references/field-guide.md#inspect-executed-work).
 - HTML/viewer resolution, presentation and delivery: [deliver an inspectable viewer](references/field-guide.md#deliver-an-inspectable-viewer).
+- Phased scoping, clean-start prompts or restarting stalled work: [scope phased reconstructions and handovers](references/field-guide.md#scope-phased-reconstructions-and-handovers).
